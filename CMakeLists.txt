@@ -12,7 +12,7 @@ endif()
 project ("Denemem")
 
 # Kaynağı bu projenin yürütülebilir dosyasına ekleyin.
-add_executable (Denemem "Denemem.cpp" "Denemem.h")
+add_executable (Denemem "Denemem.cpp" "Denemem.h" "Matematik.h" "Matematik.cpp")
 
 if (CMAKE_VERSION VERSION_GREATER 3.12)
   set_property(TARGET Denemem PROPERTY CXX_STANDARD 20)
